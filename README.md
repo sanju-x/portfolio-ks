@@ -5,7 +5,7 @@ A single-page personal portfolio: hero, about, services, projects, experience, s
 ## Publish with GitHub Pages
 
 1. Create a new repository on GitHub, for example `portfolio`.
-2. Upload every file in this folder (`index.html`, the `images/` folder, `Parvathy_K_S_CV.pdf`, `.nojekyll`, `README.md`), or push them with git:
+2. Upload every file in this folder (`index.html`, `Parvathy_K_S_CV.pdf`, `.nojekyll`, `README.md`), or push them with git:
    ```bash
    git init
    git add .
@@ -28,4 +28,4 @@ Open `index.html` in a browser.
 - Text and data live in `index.html`; the project, experience and skills lists are arrays in the `<script>` at the bottom.
 - The hero photo and card photo are embedded in the file. To use a separate image for the two red photo panels (About and Skills), add `me-red.jpg` next to `index.html`.
 - The **Download CV** buttons (hero and footer) link to `Parvathy_K_S_CV.pdf`. To update the CV, replace that file and keep the same name.
-- Project images live in `images/` (`safesense.jpg`, `virtual-vogue.jpg`, `medicare.jpg`, `heavenliness.jpg`). Replace a file, keeping its name, to change an image.
+- Project images are embedded in `index.html` (the `IMG` object in the script), so the page works as a single file.
